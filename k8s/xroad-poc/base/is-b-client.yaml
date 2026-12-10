@@ -1,0 +1,18 @@
+# Information System giả lập của tổ chức B (bên tiêu thụ API), chỉ dùng để kiểm tra.
+#   kubectl -n x-road exec deploy/is-b -- curl -s http://xroad-ss-b:8080/<đường-dẫn-dịch-vụ>
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: is-b
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: is-b }
+  template:
+    metadata:
+      labels: { app: is-b }
+    spec:
+      containers:
+        - name: client
+          image: curlimages/curl:8.7.1
+          command: ["sleep", "infinity"]

@@ -1,0 +1,9 @@
+# Overlay tạo namespace x-road và áp dụng base.
+#   ./k8s/xroad-poc/create-secrets.sh
+#   kubectl apply -k k8s/xroad-poc/overlays/x-road
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: x-road
+resources:
+  - namespace.yaml
+  - ../../base

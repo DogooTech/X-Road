@@ -26,7 +26,7 @@
 
 import { createLanguageHelper as _createLanguageHelper } from '@niis/shared-ui';
 
-const availableLanguages = ['en', 'es', 'et', 'ru', 'tk', 'pt-BR']; // Added support for the pt-BR (Brazilian Portuguese) language
+const availableLanguages = ['en', 'es', 'et', 'ru', 'tk', 'pt-BR', 'vi']; // Added support for the pt-BR (Brazilian Portuguese) and vi (Vietnamese) languages
 
 export async function createLanguageHelper() {
   return _createLanguageHelper(availableLanguages, loadMessages);

@@ -1,0 +1,17 @@
+# Base POC X-Road, không gắn namespace. Dùng qua overlay, ví dụ overlays/x-road.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - testca.yaml
+  - central-server.yaml
+  - security-server-a.yaml
+  - security-server-b.yaml
+  - is-a.yaml
+  - is-b-client.yaml
+images:
+  - name: ghcr.io/dogootech/xrddev-central-server
+    newTag: dev2026
+  - name: ghcr.io/dogootech/xrddev-security-server
+    newTag: dev2026
+  - name: ghcr.io/dogootech/xrddev-testca
+    newTag: dev2026

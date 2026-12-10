@@ -1,0 +1,1183 @@
+{
+  "accessRights": {
+    "addServiceClients": "Thêm đối tượng",
+    "addServiceClientsSuccess": "Đã thêm quyền truy cập thành công",
+    "addServiceClientsTitle": "Thêm đối tượng",
+    "addSubjectsSuccess": "Đã thêm quyền truy cập thành công",
+    "id": "ID",
+    "subsystemName": "Tên hệ thống con / Mô tả nhóm",
+    "removeAllText": "Bạn có chắc chắn muốn gỡ quyền truy cập khỏi tất cả máy khách không?",
+    "removeAllTitle": "Gỡ tất cả quyền truy cập?",
+    "removeSuccess": "Đã gỡ quyền truy cập thành công",
+    "removeText": "Bạn có chắc chắn muốn gỡ quyền truy cập khỏi máy khách này không?",
+    "removeTitle": "Gỡ quyền truy cập?",
+    "rightsGiven": "Quyền truy cập đã cấp",
+    "title": "Quyền truy cập"
+  },
+  "action": {
+    "disable": "Vô hiệu hóa",
+    "enable": "Bật",
+    "order": "Đặt mua"
+  },
+  "alert": {
+    "warningCount": "Số lượng cảnh báo giống nhau"
+  },
+  "apiKey": {
+    "role": {
+      "XROAD_SECURITYSERVER_OBSERVER": "Người quan sát Server",
+      "XROAD_SERVICE_ADMINISTRATOR": "Quản trị viên dịch vụ"
+    }
+  },
+  "backup": {
+    "createBackup": {
+      "messages": {
+        "localConfWarning": "Cảnh báo! Tệp “/etc/xroad/services/local.conf” dùng để ghi đè cấu hình đã lỗi thời và không còn được đưa vào bản sao lưu. Thay vào đó, nên sử dụng tệp “/etc/xroad/services/local.properties”."
+      }
+    }
+  },
+  "cert": {
+    "activateSuccess": "Chứng thư số đã được kích hoạt",
+    "certDeleted": "Đã xóa chứng thư số",
+    "deleteCertConfirm": "Bạn có chắc chắn muốn xóa chứng thư số này không?",
+    "deleteCertTitle": "Xóa chứng thư số?",
+    "disableSuccess": "Chứng thư số đã bị vô hiệu hóa",
+    "disabled": "đã vô hiệu hóa",
+    "expires": "Hết hạn",
+    "inUse": "đang sử dụng",
+    "serialNumber": "Số sê-ri",
+    "signCertificate": "Ký chứng thư số",
+    "state": "Trạng thái"
+  },
+  "certificate": {
+    "hash": "Mã băm chứng thư số",
+    "notAfter": "Không sau ngày",
+    "notBefore": "Không trước ngày",
+    "subjectDistinguishedName": "Tên phân biệt của chủ thể"
+  },
+  "certificateProfile": {
+    "COMMON_NAME": "Tên chung (CN)",
+    "COUNTRY_CODE": "Mã quốc gia (C)",
+    "INSTANCE_IDENTIFIER": "Định danh Instance (C)",
+    "INSTANCE_IDENTIFIER_O": "Định danh Instance (O)",
+    "MEMBER_CLASS": "Loại thành viên (O)",
+    "MEMBER_CLASS_BC": "Loại thành viên (BC)",
+    "MEMBER_CLASS_OU": "Loại thành viên (OU)",
+    "MEMBER_CODE": "Mã thành viên (CN)",
+    "MEMBER_CODE_SN": "Mã thành viên (SN)",
+    "ORGANIZATION_NAME": "Tên tổ chức (O)",
+    "ORGANIZATION_NAME_CN": "Tên tổ chức (CN)",
+    "SERIAL_NUMBER": "Số sê-ri",
+    "SERIAL_NUMBER_SN": "Số sê-ri (SN)",
+    "SERVER_CODE": "Mã máy chủ (CN)",
+    "SERVER_DNS_NAME": "Tên DNS máy chủ (CN)",
+    "SUBJECT_ALTERNATIVE_NAME": "Tên thay thế của chủ thể (SAN)"
+  },
+  "client": {
+    "action": {
+      "delete": {
+        "confirmText": "Bạn có muốn xóa máy khách này không?",
+        "confirmTitle": "Xóa máy khách",
+        "success": "Đã xóa máy khách"
+      },
+      "disable": {
+        "confirmText": "Bạn có muốn vô hiệu hóa máy khách này không?",
+        "confirmTitle": "Vô hiệu hóa máy khách",
+        "success": "Đang vô hiệu hóa máy khách"
+      },
+      "enable": {
+        "confirmText": "Bạn có muốn bật máy khách này không?",
+        "confirmTitle": "Bật máy khách",
+        "success": "Đang bật máy khách"
+      },
+      "makeOwner": {
+        "button": "Đặt làm chủ sở hữu",
+        "confirmText1": "Bạn có muốn đặt Member bên dưới làm Owner Member mới của Security Server này không?",
+        "confirmText2": "Khi nhấn nút \"Đặt làm chủ sở hữu\" bên dưới, yêu cầu thay đổi chủ sở hữu sẽ được gửi đến cơ quan quản lý X-Road.",
+        "confirmTitle": "Đặt làm Owner Member",
+        "success": "Đã thay đổi chủ sở hữu"
+      },
+      "removeOrphans": {
+        "cancelButtonText": "Không",
+        "confirmText": "Khóa ký và chứng thư số liên kết với máy khách đã xóa không còn người dùng. Xóa khóa và chứng thư số?",
+        "confirmTitle": "Xóa khóa và chứng thư số",
+        "success": "Đã xóa chứng thư số"
+      },
+      "renameSubsystem": {
+        "changeAdded": "Đã thêm thay đổi tên hệ thống con thành công và sẽ được áp dụng khi đăng ký máy khách",
+        "changeSubmitted": "Đã gửi thay đổi tên hệ thống con thành công",
+        "title": "Sửa tên hệ thống con"
+      },
+      "unregister": {
+        "confirmText": "Bạn có muốn hủy đăng ký máy khách này không?",
+        "confirmTitle": "Hủy đăng ký máy khách",
+        "success": "Đã hủy đăng ký máy khách"
+      }
+    },
+    "defaultSubsystemNameTooltip": "Chưa xác định tên hệ thống con",
+    "forbiddenDisable": "Nhà cung cấp dịch vụ quản lý không đủ điều kiện để vô hiệu hóa.",
+    "id": "ID",
+    "member": "Thành viên",
+    "memberClass": "Loại thành viên",
+    "memberCode": "Mã thành viên",
+    "memberName": "Tên thành viên",
+    "name": "Tên",
+    "owner": "Chủ sở hữu",
+    "status": "Trạng thái",
+    "statusText": {
+      "deletionInProgress": "ĐANG XÓA",
+      "disabled": "ĐÃ VÔ HIỆU HÓA",
+      "disablingInProgress": "ĐANG VÔ HIỆU HÓA",
+      "enablingInProgress": "ĐANG BẬT",
+      "globalError": "LỖI TOÀN CỤC",
+      "nameSet": "Thay đổi tên sẽ được áp dụng khi đăng ký máy khách",
+      "nameSubmitted": "Đã gửi thay đổi tên",
+      "registered": "ĐÃ ĐĂNG KÝ",
+      "registrationInProgress": "ĐANG ĐĂNG KÝ",
+      "saved": "ĐÃ LƯU"
+    },
+    "subsystemCode": "Mã hệ thống con",
+    "subsystemName": "Tên hệ thống con",
+    "subsystemTitleSuffix": " (@:general.subsystem)",
+    "unknownMember": "thành viên không xác định"
+  },
+  "clients": {
+    "action": {
+      "register": {
+        "confirm": {
+          "text": "Bạn có chắc chắn muốn gửi yêu cầu đăng ký máy khách không?",
+          "title": "Đăng ký máy khách"
+        },
+        "success": "Đã gửi yêu cầu đăng ký máy khách thành công"
+      }
+    }
+  },
+  "csr": {
+    "addKey": "Thêm khóa",
+    "certificationService": "Dịch vụ chứng thực",
+    "client": "Máy khách",
+    "csrDetails": "Chi tiết CSR",
+    "csrFormat": "Định dạng CSR",
+    "eabCredRequired": "Tổ chức chứng thực được chọn yêu cầu liên kết tài khoản bên ngoài cho ACME, nhưng thông tin xác thực bị thiếu trong cấu hình.",
+    "failedFetchAcmeMetadata": "Không thể lấy siêu dữ liệu ACME của Tổ chức chứng thực được chọn, điều này có thể gây lỗi ở các bước tiếp theo.",
+    "generateCsr": "Tạo CSR",
+    "helpCertificationService": "Tổ chức chứng thực (CA) sẽ cấp chứng thư số.",
+    "helpClient": "Member X-Road mà chứng thư số sẽ được cấp cho.",
+    "helpCsrFormat": "Định dạng của yêu cầu ký chứng thư số theo yêu cầu của CA.",
+    "helpUsage": "Chính sách sử dụng chứng thư số: ký thông điệp hoặc xác thực Security Server.",
+    "orderAcmeCertificate": "Đặt mua chứng thư số từ ACME Server bằng CSR đã tạo và nhập chứng thư số trả về vào token.",
+    "saveInfo": "Tạo CSR mới và lưu vào nơi an toàn.",
+    "usage": "Mục đích sử dụng"
+  },
+  "customValidation": {
+    "invalidEndpoint": "Endpoint chứa ký tự không hợp lệ",
+    "invalidUrl": "URL không hợp lệ",
+    "invalidXrdIdentifier": "Giá trị định danh chứa ký tự không hợp lệ",
+    "requiredIf": "Trường {fieldName} là bắt buộc",
+    "description": "Chỉ sử dụng các ký tự mô tả hợp lệ"
+  },
+  "diagnostics": {
+    "addOnStatus": {
+      "messageLogDisabled": "Bị vô hiệu hóa bởi cấu hình"
+    },
+    "costType": "Loại chi phí",
+    "downloadReport": "Tải xuống báo cáo chẩn đoán",
+    "encryption": {
+      "backup": {
+        "configuredKeyId": "ID khóa đã cấu hình",
+        "title": "Mã hóa sao lưu"
+      },
+      "messageLog": {
+        "archive": {
+          "defaultKeyNote": "Thành viên này được cấu hình để sử dụng khóa mã hóa mặc định của máy chủ. Để tăng cường bảo mật, nên cân nhắc chỉ định một khóa riêng.",
+          "groupingTitle": "Quy tắc nhóm:",
+          "keyId": "ID khóa",
+          "memberIdentifier": "Định danh thành viên",
+          "title": "Mã hóa lưu trữ nhật ký thông điệp"
+        },
+        "database": {
+          "title": "Mã hóa cơ sở dữ liệu nhật ký thông điệp"
+        }
+      },
+      "status": {
+        "false": "Đã vô hiệu hóa",
+        "true": "Đã bật"
+      },
+      "statusTitle": "Trạng thái mã hóa:"
+    },
+    "globalConfiguration": {
+      "configurationStatus": {
+        "ERROR_CODE_CANNOT_DOWNLOAD_CONF": "Không thể tải xuống cấu hình toàn cục. Hãy kiểm tra kết nối mạng.",
+        "ERROR_CODE_EXPIRED_CONF": "Cấu hình toàn cục đã tải xuống đã hết hạn.",
+        "ERROR_CODE_INTERNAL": "Đã xảy ra lỗi nội bộ.",
+        "ERROR_CODE_INVALID_SIGNATURE_VALUE": "Giá trị chữ ký không hợp lệ.",
+        "ERROR_CODE_MISSING_PRIVATE_PARAMS": "Cấu hình toàn cục đã tải xuống không chứa các tham số riêng tư",
+        "ERROR_CODE_UNINITIALIZED": "Máy khách cấu hình đang khởi tạo.",
+        "WAITING": "Máy khách cấu hình đang khởi tạo.",
+        "OK": "Mọi thứ bình thường",
+        "UNKNOWN": "Không xác định"
+      },
+      "last_successful_url": "URL thành công gần nhất",
+      "title": "Cấu hình toàn cục"
+    },
+    "javaVersion": {
+      "earliest": "Phiên bản được hỗ trợ sớm nhất",
+      "latest": "Phiên bản được hỗ trợ mới nhất",
+      "notSupported": "Phiên bản Java hiện tại không được hỗ trợ",
+      "ok": "Mọi thứ bình thường",
+      "title": "Phiên bản Java",
+      "vendor": "Tên nhà cung cấp"
+    },
+    "mailNotificationConfiguration": {
+      "confStatus": {
+        "false": "Cấu hình chưa hoàn tất",
+        "true": "Đã cấu hình"
+      },
+      "configuration": "Cấu hình máy chủ thư",
+      "enabled": {
+        "false": "Đã vô hiệu hóa",
+        "true": "Đã bật"
+      },
+      "help": {
+        "description": "Thông báo qua thư được tự động gửi đến những người nhận đã cấu hình cho các sự kiện sau, tùy theo cấu hình: gia hạn chứng thư số xác thực qua ACME thành công / thất bại, gia hạn chứng thư số ký qua ACME thành công / thất bại, đăng ký chứng thư số xác thực thành công. Việc bật thông báo qua email yêu cầu thay đổi cấu hình của Security Server. Vui lòng xem Hướng dẫn sử dụng Security Server để biết chi tiết.",
+        "title": "Các trạng thái thông báo qua thư hiện có"
+      },
+      "recipientsEmails": "Email người nhận",
+      "status": "Trạng thái",
+      "sentTestMail": "Gửi email thử nghiệm",
+      "title": "Trạng thái thông báo qua thư",
+      "type": {
+        "ACME_FAILURE": "Thông báo ACME thất bại",
+        "ACME_SUCCESS": "Thông báo ACME thành công",
+        "AUTH_CERT_REGISTERED": "Thông báo đã đăng ký chứng thư số AUTH",
+        "ACME_CERT_AUTOMATICALLY_ACTIVATED": "Thông báo chứng thư số ACME được tự động kích hoạt",
+        "ACME_CERT_AUTOMATIC_ACTIVATION_FAILURE": "Thông báo tự động kích hoạt chứng thư số ACME thất bại"
+      },
+      "types": "Các loại thông báo qua thư"
+    },
+    "maintenanceMode": {
+      "enableTitle": "Bật chế độ bảo trì",
+      "enableConfirm": "Bạn có muốn bật chế độ bảo trì không?",
+      "enableSuccess": "Đang bật chế độ bảo trì",
+      "disableTitle": "Vô hiệu hóa chế độ bảo trì",
+      "disableConfirm": "Bạn có muốn vô hiệu hóa chế độ bảo trì không?",
+      "disableSuccess": "Đang vô hiệu hóa chế độ bảo trì",
+      "forbiddenEnable": "Không thể bật chế độ bảo trì cho nhà cung cấp dịch vụ quản lý",
+      "label": "Chế độ bảo trì:",
+      "status": {
+        "DISABLED_MAINTENANCE_MODE": "Chế độ bảo trì đã bị vô hiệu hóa",
+        "ENABLED_MAINTENANCE_MODE": "Chế độ bảo trì đã được bật",
+        "PENDING_DISABLE_MAINTENANCE_MODE": "Đã gửi yêu cầu vô hiệu hóa chế độ bảo trì",
+        "PENDING_ENABLE_MAINTENANCE_MODE": "Đã gửi yêu cầu bật chế độ bảo trì"
+      }
+    },
+    "message": "Thông điệp",
+    "nextUpdate": "Cập nhật tiếp theo",
+    "ocspResponders": {
+      "certificationService": "Dịch vụ chứng thực:",
+      "ocspStatus": {
+        "ERROR_CODE_OCSP_CONNECTION_ERROR": "Không thể kết nối đến OCSP responder",
+        "ERROR_CODE_OCSP_FAILED": "Không thể lấy phản hồi từ OCSP responder",
+        "ERROR_CODE_OCSP_RESPONSE_INVALID": "Không thể phân tích phản hồi OCSP",
+        "ERROR_CODE_OCSP_RESPONSE_UNVERIFIED": "Không thể xác minh phản hồi OCSP",
+        "ERROR_CODE_OCSP_UNINITIALIZED": "Chưa gửi yêu cầu trạng thái",
+        "WAITING": "Chưa gửi yêu cầu trạng thái",
+        "OK": "Mọi thứ bình thường",
+        "UNKNOWN": "Không xác định"
+      },
+      "title": "OCSP responder"
+    },
+    "previousUpdate": "Cập nhật trước đó",
+    "proxyMemoryUsage": {
+      "alertOverThreshold": "Cảnh báo: Mức sử dụng bộ nhớ của Proxy vượt quá ngưỡng đã cấu hình",
+      "max": "Bộ nhớ tối đa",
+      "ok": "Mọi thứ bình thường",
+      "threshold": "Ngưỡng",
+      "title": "Mức sử dụng bộ nhớ của Proxy",
+      "total": "Tổng bộ nhớ đã cấp phát",
+      "usagePercent": "Bộ nhớ đã dùng (%)",
+      "used": "Bộ nhớ đã dùng"
+    },
+    "serviceUrl": "URL dịch vụ",
+    "status": "Trạng thái",
+    "timestamping": {
+      "timestampingStatus": {
+        "ERROR_CODE_INTERNAL": "Đã xảy ra lỗi nội bộ",
+        "ERROR_CODE_MALFORMED_TIMESTAMP_SERVER_URL": "URL máy chủ dấu thời gian không đúng định dạng. Hãy kiểm tra URL.",
+        "ERROR_CODE_TIMESTAMP_REQUEST_TIMED_OUT": "Kết nối đã hết thời gian chờ. Hãy kiểm tra kết nối mạng.",
+        "ERROR_CODE_TIMESTAMP_UNINITIALIZED": "Kết nối bình thường, chưa có yêu cầu dấu thời gian nào được thực hiện",
+        "ERROR_CODE_UNKNOWN_HOST": "Lỗi kết nối, máy chủ không xác định",
+        "WAITING": "Kết nối bình thường, chưa có yêu cầu dấu thời gian nào được thực hiện",
+        "OK": "Mọi thứ bình thường",
+        "UNKNOWN": "Không xác định"
+      },
+      "title": "Timestamping"
+    },
+    "traffic": {
+      "period": "Khoảng thời gian",
+      "periodInfo": "Chọn thời điểm bắt đầu và kết thúc",
+      "date": "Ngày",
+      "time": "Giờ",
+      "party": "Bên tham gia",
+      "partyInfo": "Dịch vụ, hệ thống con, thành viên",
+      "client": "Máy khách",
+      "service": "Dịch vụ",
+      "exchangeRole": "Vai trò trao đổi",
+      "exchangeRoleInfo": "Bên cung cấp hoặc bên sử dụng",
+      "producer": "Bên cung cấp",
+      "status": "Trạng thái",
+      "statusInfo": "Trạng thái trao đổi thông điệp",
+      "success": "Thành công",
+      "failure": "Thất bại",
+      "successfulRequests": "Yêu cầu thành công",
+      "failedRequests": "Yêu cầu thất bại",
+      "disabledTitle": "Giám sát dữ liệu vận hành đã bị vô hiệu hóa",
+      "disabledMessage": "Giám sát dữ liệu vận hành đã bị vô hiệu hóa đối với Security Server này. Để bật, vui lòng cài đặt add-on giám sát dữ liệu vận hành (xroad-addon-opmonitoring)."
+    },
+    "connection": {
+      "ok": "Mọi thứ bình thường",
+      "test": "Kiểm tra",
+      "centralServer": {
+        "authCertRequest": "Dịch vụ đăng ký chứng thư số xác thực",
+        "globalConf": "Tải xuống cấu hình toàn cục",
+        "globalConfHttp": "http",
+        "globalConfHttps": "https",
+        "title": "Central Server"
+      },
+      "management": {
+        "title": "Security Server quản lý"
+      },
+      "securityServer": {
+        "client": "Máy khách",
+        "sourceClient": "Máy khách nguồn",
+        "rest": "REST",
+        "securityServer": "Security Server",
+        "soap": "SOAP",
+        "title": "Security Server khác",
+        "target": "Đích",
+        "targetClient": "Máy khách đích"
+      }
+    }
+  },
+  "endpoints": {
+    "addEndpoint": "Thêm Endpoint",
+    "all": "TẤT CẢ",
+    "deleteEndpointText": "Bạn có chắc chắn muốn xóa endpoint này không",
+    "deleteSuccess": "Đã gỡ endpoint thành công",
+    "deleteTitle": "Xóa endpoint",
+    "details": "Chi tiết endpoint",
+    "editSuccess": "Đã lưu thay đổi của endpoint thành công",
+    "endpointHelp1": "Đường dẫn tương đối so với đường dẫn gốc của API, ví dụ '/pets'. Có thể dùng dấu hoa thị (*) làm ký tự đại diện",
+    "endpointHelp2": "* = khớp một đoạn đường dẫn.",
+    "endpointHelp3": "** = khớp không hoặc nhiều đoạn, ví dụ '/pets/**'.",
+    "endpointHelp4": "Các tham số đường dẫn phải được thay bằng dấu hoa thị, ví dụ '/pets/{id}/images' => '/pets/*/images'.",
+    "httpRequestMethod": "Phương thức yêu cầu HTTP",
+    "path": "Đường dẫn",
+    "saveNewEndpointSuccess": "Đã tạo endpoint mới thành công"
+  },
+  "error_code": {
+    "accessright_not_found": "Không tìm thấy quyền truy cập",
+    "acme": {
+      "account_creation_failure": "Tạo tài khoản trên ACME server thất bại. Nếu yêu cầu liên kết tài khoản bên ngoài, hãy kiểm tra thông tin xác thực đúng đã được cấu hình trong acme.yml",
+      "account_key_pair_error": "Lấy cặp khóa cho tài khoản ACME server thất bại",
+      "account_keystore_password_missing": "Thiếu mật khẩu keystore của tài khoản ACME trong tệp cấu hình acme.yml",
+      "acme_yaml_missing": "Thiếu tệp cấu hình ACME acme.yml",
+      "acme_yaml_account_keystore_password_update_error": "Cập nhật mật khẩu keystore của tài khoản ACME trong tệp cấu hình acme.yml thất bại",
+      "authorization_failure": "Ủy quyền thất bại. Thường liên quan đến lỗi xác thực challenge, vốn cần thiết để chứng minh quyền sở hữu tên miền",
+      "authorization_wait_failure": "Chờ hoàn tất ủy quyền thất bại",
+      "certificate_failure": "Lấy chứng thư số từ ACME server thất bại",
+      "certificate_wait_failure": "Chờ tạo chứng thư số mới thất bại",
+      "challenge_trigger_failure": "Yêu cầu ACME server xác thực challenge thất bại",
+      "eab_credentials_missing": "Thiếu thông tin xác thực liên kết tài khoản bên ngoài, nhưng thông tin này là bắt buộc",
+      "eab_secret_length": "Độ dài khóa bí mật base64 của liên kết tài khoản bên ngoài không hợp lệ",
+      "fetching_metadata_error": "Lấy siêu dữ liệu ACME server thất bại. ACME Server có thể không thể truy cập được",
+      "http_challenge_file_creation": "Tạo tệp ACME HTTP challenge thất bại",
+      "http_challenge_file_deletion": "Xóa tệp ACME HTTP challenge thất bại",
+      "http_challenge_missing": "Hiện tại X-Road chỉ hỗ trợ HTTP challenge, nhưng lựa chọn này không có trong các tùy chọn khả dụng từ ACME server",
+      "http_challenge_token_invalid": "ACME server trả về token HTTP challenge không hợp lệ",
+      "order_creation_failure": "Tạo Order mới trên ACME server thất bại",
+      "order_finalization_failure": "Hoàn tất Order trên ACME server thất bại"
+    },
+    "action_not_possible": "Không thể thực hiện hành động",
+    "additional_member_already_exists": "Thành viên bổ sung đã tồn tại",
+    "already_disabled_maintenance_mode": "Chế độ bảo trì đã bị vô hiệu hóa",
+    "already_enabled_maintenance_mode": "Chế độ bảo trì đã được bật",
+    "anchor_already_exists": "Neo cấu hình đã tồn tại",
+    "anchor_file_not_found": "Không tìm thấy tệp neo cấu hình",
+    "anchor_not_found": "Không tìm thấy neo cấu hình",
+    "anchor_upload_failed": "Tải lên neo cấu hình thất bại",
+    "auth_cert_not_supported": "Chứng thư số xác thực không được hỗ trợ",
+    "base_endpoint_not_found": "Không tìm thấy endpoint cơ sở",
+    "ca_cert_status_processing_failure": "Xử lý trạng thái chứng thư số CA thất bại",
+    "cannot_delete_owner": "Không thể xóa chủ sở hữu",
+    "cannot_register_owner": "Không thể đăng ký chủ sở hữu",
+    "cannot_unregister_owner": "Không thể hủy đăng ký chủ sở hữu",
+    "cert_wrong_usage": "Sử dụng chứng thư số sai mục đích",
+    "certificate_already_exists": "Chứng thư số đã tồn tại",
+    "certificate_authority_not_found": "Không tìm thấy tổ chức chứng thực",
+    "certificate_id_not_found": "Không tìm thấy ID chứng thư số",
+    "certificate_not_found": "Không tìm thấy chứng thư số",
+    "certificate_profile_instantiation_failure": "Khởi tạo hồ sơ chứng thư số thất bại",
+    "client_already_exists": "Máy khách đã tồn tại",
+    "client_not_deleted": "Không thể xóa khóa, chứng thư số và CSR vì chúng thuộc về một máy khách hiện có",
+    "client_not_found": "Không tìm thấy máy khách",
+    "conf_download_failed": "Tải xuống cấu hình thất bại",
+    "conf_verification": {
+      "anchor_not_for_external_source": "Neo cấu hình trỏ đến nguồn cấu hình nội bộ. Chỉ hỗ trợ neo cấu hình của nguồn cấu hình bên ngoài làm neo tin cậy.",
+      "missing_private_params": "Nhập neo cấu hình thất bại: tệp neo cấu hình không hợp lệ",
+      "other": "Xác minh cấu hình từ nguồn thất bại",
+      "outdated": "Cấu hình từ nguồn đã lỗi thời",
+      "signature_invalid": "Không thể xác minh chữ ký của cấu hình",
+      "unreachable": "Không thể truy cập nguồn cấu hình, hãy kiểm tra URL nguồn trong tệp neo cấu hình đã tải lên"
+    },
+    "core": {
+      "Server": {
+        "InternalError": "Lỗi nội bộ",
+        "ServerProxy": {
+          "ServiceFailed": {
+            "HttpError": "Lỗi HTTP",
+            "SslAuthenticationFailed": "Xác thực SSL thất bại"
+          },
+          "UnknownService": "Dịch vụ không xác định"
+        }
+      }
+    },
+    "csr_not_found": "Không tìm thấy CSR",
+    "database_error": "Lỗi cơ sở dữ liệu",
+    "diagnostic_request_failed": "Yêu cầu chẩn đoán thất bại",
+    "duplicate_accessright": "Quyền truy cập bị trùng lặp",
+    "endpoint_already_exists": "Endpoint đã tồn tại",
+    "endpoint_not_found": "Không tìm thấy endpoint",
+    "failed_to_save_instance_identifier": "Lưu định danh Instance vào tệp thất bại",
+    "forbidden_disable_management_service_client": "Không thể vô hiệu hóa nhà cung cấp dịch vụ quản lý.",
+    "forbidden_enable_maintenance_mode_for_management_service": "Không thể vô hiệu hóa nhà cung cấp dịch vụ quản lý.",
+    "global_conf_download_request_failed": "Yêu cầu tải xuống cấu hình toàn cục thất bại",
+    "global_conf_download_url_connection_failure": "Mở kết nối đến URL tải xuống cấu hình toàn cục thất bại",
+    "global_conf_get_version_failed": "Xác định phiên bản cấu hình toàn cục từ URL thất bại",
+    "global_conf_header_field_missing": "Phản hồi cấu hình toàn cục thiếu trường tiêu đề bắt buộc {0}",
+    "global_conf_header_field_missing_parameter": "Trường tiêu đề {0} của phản hồi cấu hình toàn cục thiếu tham số {1}",
+    "global_conf_header_field_wrong_value": "Trường tiêu đề {0} của phản hồi cấu hình toàn cục có giá trị sai (giá trị: {1}, mong đợi: {2})",
+    "global_conf_missing_signed_data": "Cấu hình toàn cục thiếu dữ liệu đã ký",
+    "global_conf_missing_signed_data_expiration_date": "Dữ liệu đã ký của cấu hình toàn cục thiếu ngày hết hạn",
+    "global_conf_missing_verification_cert": "Không tìm thấy chứng thư số xác minh (mã băm chứng thư số {0}) để xác minh chữ ký của cấu hình toàn cục",
+    "global_conf_outdated": "Cấu hình toàn cục đã lỗi thời",
+    "global_conf_parsing_downloaded_conf_directory_failure": "Phân tích thư mục cấu hình toàn cục đã tải xuống từ {0} thất bại",
+    "global_conf_part_invalid_instance_identifier": "Tệp phần cấu hình toàn cục {0} có định danh Instance không hợp lệ",
+    "global_conf_part_download_failure": "Tải xuống phần cấu hình toàn cục thất bại",
+    "global_conf_part_downloaded_file_integrity_failure": "Xác minh tính toàn vẹn của phần cấu hình toàn cục đã tải xuống {0} thất bại",
+    "global_conf_part_downloaded_hash_failure": "Lấy mã băm của phần cấu hình toàn cục đã tải xuống thất bại",
+    "global_conf_part_file_expiration_date_update_failure": "Cập nhật ngày hết hạn của tệp phần cấu hình toàn cục thất bại",
+    "global_conf_part_file_hash_failure": "Lấy mã băm của tệp cấu hình toàn cục hiện có thất bại",
+    "global_conf_part_file_save_failure": "Lưu tệp phần cấu hình toàn cục vào {0} thất bại",
+    "global_conf_part_reserved_file_name": "Phần cấu hình toàn cục {0} được phân giải thành một tên tệp dành riêng",
+    "global_conf_part_duplicate_target": "Hai phần cấu hình được phân giải về cùng một đường dẫn đích {0}",
+    "global_conf_signature_decode_failure": "Giải mã chữ ký của cấu hình toàn cục thất bại",
+    "global_conf_signature_verification_failure": "Xác minh chữ ký của cấu hình toàn cục thất bại",
+    "gpg_key_generation_failed": "Tạo cặp khóa GPG thất bại",
+    "gpg_key_generation_interrupted": "Việc tạo cặp khóa GPG bị gián đoạn",
+    "identifier_not_found": "Không tìm thấy định danh",
+    "illegal_generated_endpoint_remove": "Không được phép gỡ endpoint được tạo tự động",
+    "illegal_generated_endpoint_update": "Không được phép cập nhật endpoint được tạo tự động",
+    "import_internal_cert_failed": "Nhập chứng thư số nội bộ thất bại",
+    "internal_anchor_upload_invalid_instance_id": "Neo cấu hình có ID Instance không hợp lệ",
+    "internal_key_cert_interrupted": "Chứng thư số khóa nội bộ bị gián đoạn",
+    "invalid_characters_pin": "PIN chứa ký tự không hợp lệ",
+    "invalid_dn_parameter": "Tham số DN không hợp lệ",
+    "invalid_https_url": "URL không sử dụng HTTPS",
+    "invalid_init_params": "Tham số khởi tạo không hợp lệ",
+    "invalid_instance_identifier": "Định danh Instance không hợp lệ",
+    "invalid_member_class": "Loại thành viên không hợp lệ",
+    "invalid_pem_csr": "CSR PEM không hợp lệ",
+    "invalid_service_client_id": "ID máy khách dịch vụ không hợp lệ",
+    "invalid_service_url": "URL dịch vụ không hợp lệ",
+    "invalid_wsdl": "WSDL không hợp lệ",
+    "invalid_wsdl_service_identifier": "Định danh dịch vụ WSDL không hợp lệ",
+    "io_error": "Lỗi IO",
+    "key_and_cert_generation_failed": "Tạo khóa và chứng thư số thất bại",
+    "key_not_found": "Không tìm thấy khóa",
+    "local_group_code_already_exists": "Mã nhóm cục bộ đã tồn tại",
+    "local_group_member_already_exists": "Thành viên nhóm cục bộ đã tồn tại",
+    "local_group_member_not_found": "Không tìm thấy thành viên nhóm cục bộ",
+    "local_group_not_found": "Không tìm thấy nhóm cục bộ",
+    "maintenance_mode_change_request_already_submitted": "Thay đổi chế độ bảo trì đang chờ xử lý",
+    "malformed_anchor": "Neo cấu hình không đúng định dạng",
+    "malformed_global_conf": "Cấu hình toàn cục không đúng định dạng",
+    "malformed_url": "URL không đúng định dạng",
+    "management_request_sending_failed": "Gửi yêu cầu quản lý thất bại",
+    "member_already_owner": "Thành viên đã là chủ sở hữu",
+    "member_class_exists": "Loại thành viên đã tồn tại",
+    "member_class_not_provided": "Chưa cung cấp loại thành viên",
+    "member_code_exists": "Mã thành viên đã tồn tại",
+    "member_code_not_provided": "Chưa cung cấp mã thành viên",
+    "missing_parameter": "Thiếu tham số",
+    "mlog": {
+      "adding_signature_to_ts_token_failed": "Thêm chứng thư số của người ký vào token dấu thời gian thất bại",
+      "calculating_message_digest_failed": "Tính toán bản tóm tắt thông điệp thất bại",
+      "failed_to_build_signature_hash_chain": "Xây dựng chuỗi mã băm chữ ký cho dấu thời gian theo lô thất bại",
+      "failed_to_prepare_signature_data": "Chuẩn bị dữ liệu chữ ký cho dấu thời gian thất bại",
+      "log_manager_unavailable": "Không thể kết nối đến LogManager, không có trạng thái dấu thời gian tức thời",
+      "malformed_timestamp_server_url": "URL máy chủ dấu thời gian không đúng định dạng. Hãy kiểm tra URL.",
+      "message_log_record_not_found": "Không tìm thấy bản ghi nhật ký trong cơ sở dữ liệu",
+      "no_log_records_specified": "Không thể gắn dấu thời gian, chưa chỉ định bản ghi nhật ký nào",
+      "no_signature_hashes_specified": "Không thể gắn dấu thời gian, chưa chỉ định mã băm chữ ký nào",
+      "no_timestamping_provider_found": "Chưa cấu hình dịch vụ dấu thời gian nào",
+      "reading_timestamp_response_failed": "Không thể đọc phản hồi dấu thời gian. Phản hồi phải có cấu trúc ASN.1 hợp lệ",
+      "timestamp_non_granted_response": "Trạng thái trong phản hồi dấu thời gian không phải 'granted' hay 'grantedWithMods'. (status: {0} statusString: {1} failInfo: {2})",
+      "timestamping_non_ok_response": "Phản hồi dấu thời gian không trả về trạng thái HTTP 'OK'. Phản hồi là: {0}, {1}",
+      "timestamp_provider_connection_failed": "Lỗi mạng: kết nối đến dịch vụ dấu thời gian thất bại",
+      "timestamp_record_save_failure": "Không thể lưu bản ghi dấu thời gian vào cơ sở dữ liệu",
+      "timestamp_request_timed_out": "Kết nối đã hết thời gian chờ. Hãy kiểm tra kết nối mạng.",
+      "timestamp_response_object_creation_failed": "Không thể tạo đối tượng phản hồi dấu thời gian RFC 3161",
+      "timestamp_response_validation_failed": "Xác thực phản hồi dấu thời gian so với yêu cầu thất bại",
+      "timestamp_signer_verification_failed": "Xác minh thông tin người ký dấu thời gian thất bại. Thông điệp từ bộ xác minh: {0}",
+      "timestamp_token_encoding_failed": "Mã hóa der của token dấu thời gian thất bại",
+      "timestamp_token_signer_info_not_found": "Không thể lấy thông tin người ký từ token dấu thời gian",
+      "tsp_certificate_not_found": "Không tìm thấy chứng thư số TSP",
+      "updating_message_signature_failed": "Cập nhật thuộc tính chữ ký thông điệp trong cơ sở dữ liệu thất bại"
+    },
+    "network_error": "Lỗi mạng",
+    "http_error": "Lỗi HTTP",
+    "ocsp_connection_error": "Không thể kết nối đến OCSP responder",
+    "ocsp_failed": "Không thể lấy phản hồi từ OCSP responder",
+    "ocsp_response_parsing_failure": "Không thể phân tích phản hồi OCSP",
+    "ocsp_response_verification_failure": "Không thể xác minh phản hồi OCSP",
+    "openapi_parsing_error": "Phân tích mô tả OpenApi3 thất bại",
+    "orphans_not_found": "Không tìm thấy khóa, chứng thư số và/hoặc CSR mồ côi thuộc về máy khách đã cho",
+    "pin_code_exists": "Mã PIN đã tồn tại",
+    "pin_code_not_provided": "Chưa cung cấp mã PIN",
+    "pin_incorrect": "PIN không đúng. Vui lòng thử lại.",
+    "process_failed": "Tiến trình thất bại",
+    "process_not_executable": "Tiến trình không thể thực thi",
+    "server_already_fully_initialized": "Máy chủ đã được khởi tạo hoàn toàn",
+    "server_code_exists": "Mã máy chủ đã tồn tại",
+    "server_code_not_provided": "Chưa cung cấp mã máy chủ",
+    "service_already_exists": "Dịch vụ đã tồn tại",
+    "service_client_not_found": "Không tìm thấy máy khách dịch vụ",
+    "service_code_already_exists": "Mã dịch vụ đã tồn tại",
+    "service_code_reserved": "Mã dịch vụ được cung cấp đã được dành riêng cho hệ thống nội bộ và không thể gán cho các dịch vụ tùy chỉnh.",
+    "service_description_not_found": "Không tìm thấy mô tả dịch vụ",
+    "service_not_found": "Không tìm thấy dịch vụ",
+    "sign_cert_not_supported": "Chứng thư số ký không được hỗ trợ",
+    "software_token_init_failed": "Khởi tạo software token thất bại",
+    "ssl_authentication_failed": "Xác thực SSL thất bại",
+    "timestamping_service_already_configured": "Dịch vụ dấu thời gian đã được cấu hình",
+    "timestamping_service_not_found": "Không tìm thấy dịch vụ dấu thời gian",
+    "token": {
+      "malformed_csr": "Dữ liệu CSR không đúng định dạng"
+    },
+    "token_not_active": "Token không hoạt động",
+    "unknown_host": "Lỗi kết nối, máy chủ không xác định",
+    "unsupported_openapi_version": "Phiên bản OpenAPI không được hỗ trợ. Hiện chỉ hỗ trợ các phiên bản 3.0.x và 3.1.0.",
+    "url_already_exists": "URL đã tồn tại",
+    "warnings_detected": "Phát hiện cảnh báo",
+    "wrong_key_usage": "Sử dụng khóa sai mục đích",
+    "wrong_servicedescription_type": "Loại mô tả dịch vụ không đúng",
+    "wsdl_download_failed": "Tải xuống WSDL thất bại",
+    "wsdl_exists": "WSDL đã tồn tại",
+    "wsdl_validator_interrupted": "Trình xác thực WSDL bị gián đoạn",
+    "wsdl_validator_not_executable": "Trình xác thực WSDL không thể thực thi"
+  },
+  "fields": {
+    "C": "Mã quốc gia",
+    "CN": "Tên DNS máy chủ",
+    "O": "Tên tổ chức",
+    "addClient": {
+      "memberClass": "Loại thành viên",
+      "memberCode": "Mã thành viên",
+      "subsystemCode": "Mã hệ thống con",
+      "subsystemName": "Tên hệ thống con"
+    },
+    "certificationService": "Dịch vụ chứng thực",
+    "clientAdd": {
+      "client": {
+        "memberCode": "Mã thành viên",
+        "subsystemCode": "Mã hệ thống con"
+      }
+    },
+    "confirmPin": "Xác nhận PIN",
+    "csr": {
+      "certService": "Dịch vụ chứng thực",
+      "certificationService": "Dịch vụ chứng thực",
+      "client": "Máy khách",
+      "csrFormat": "Định dạng CSR",
+      "usage": "Mục đích sử dụng"
+    },
+    "dns": "DNS",
+    "keys": {
+      "name": "Tên"
+    },
+    "maintenanceModeMessage": "Thông điệp chế độ bảo trì",
+    "memberCode": "Mã thành viên",
+    "path": "đường dẫn",
+    "pin": "PIN",
+    "securityServerAddress": "Địa chỉ Security Server",
+    "serialNumber": "Số sê-ri",
+    "serviceCode": "Mã dịch vụ",
+    "serviceDescriptionAdd": {
+      "restServiceCode": "Mã dịch vụ"
+    },
+    "serviceDescriptionUpdate": {
+      "newRestServiceCode": "Mã dịch vụ"
+    },
+    "serviceTimeout": "Thời gian chờ",
+    "serviceType": "Loại dịch vụ",
+    "serviceUrl": "URL",
+    "subjectAltName": "Tên thay thế của chủ thể",
+    "token": {
+      "friendlyName": "Tên gợi nhớ",
+      "newPin": "PIN mới",
+      "newPinConfirm": "Xác nhận PIN mới",
+      "oldPin": "PIN cũ"
+    },
+    "tokenPin": "PIN của token",
+    "url": "URL",
+    "username": "Tên người dùng"
+  },
+  "general": {
+    "instance": "Instance",
+    "memberClass": "Loại thành viên",
+    "memberCode": "Mã thành viên",
+    "name": "Tên",
+    "subsystem": "hệ thống con",
+    "subsystemCode": "Mã hệ thống con",
+    "type": "Loại",
+    "undefinedSubsystemName": "chưa xác định"
+  },
+  "global": {
+    "appTitle": "X-Road Security Server"
+  },
+  "globalAlert": {
+    "backupRestoreInProgress": "Cấu hình Security Server đang được khôi phục từ bản sao lưu. Tiến trình bắt đầu lúc {startTime}",
+    "certificateRenewalJobFailure": "Tác vụ gia hạn chứng thư số gần nhất đã thất bại.",
+    "certificateRenewalJobFailureAuth": "Chứng thư số xác thực thất bại:",
+    "certificateRenewalJobFailureSign": "Chứng thư số ký thất bại:",
+    "globalConfigurationInvalid": "Cấu hình toàn cục đã hết hạn",
+    "navigateToKeysPage": "Xem trang khóa và chứng thư số để biết thêm chi tiết",
+    "secondaryNode": "Bạn đang ở một nút phụ trong cụm Security Server. Việc sửa đổi cấu hình bị vô hiệu hóa.",
+    "softTokenPinNotEntered": "Vui lòng nhập PIN của soft token"
+  },
+  "initialConfiguration": {
+    "anchor": {
+      "generated": "Thời điểm tạo",
+      "hash": "Mã băm (SHA-224)",
+      "info": "Nhập neo cấu hình do quản trị viên Central Server cung cấp.",
+      "title": "Neo cấu hình"
+    },
+    "member": {
+      "info": "Xác định thành viên sẽ đóng vai trò chủ sở hữu Security Server:",
+      "serverCodeHelp": "Mã Security Server định danh duy nhất Security Server này trong tất cả các Security Server của cùng một chủ sở hữu.",
+      "title": "Owner Member"
+    },
+    "noInitializationStatus": "Không có trạng thái khởi tạo",
+    "noPermission": "Security Server này hiện chưa được khởi tạo, vui lòng liên hệ quản trị viên để thực hiện cấu hình ban đầu",
+    "pin": {
+      "confirmPin": "Xác nhận PIN",
+      "info1": "Software token là nơi lưu trữ các khóa AUTH của Security Server. Vui lòng xác định PIN để đăng nhập vào software token.",
+      "info2": "Đã thu thập đủ thông tin cần thiết, nhấn nút Gửi để khởi tạo Security Server.",
+      "info3": "Sau khi khởi tạo xong, bạn phải hoàn tất cấu hình Security Server - chỉ cần nhấp vào nút Cấu hình trong thông báo sẽ xuất hiện sau ít phút.",
+      "pin": "PIN",
+      "pinMatchError": "PIN xác nhận không khớp",
+      "title": "PIN của token"
+    },
+    "success": "Đã khởi tạo máy chủ",
+    "title": "Cấu hình ban đầu",
+    "warning": {
+      "init_server_id_exists": "ID máy chủ đã tồn tại",
+      "init_server_owner_exists": "Chủ sở hữu máy chủ đã tồn tại",
+      "init_servercode_exists": "Mã máy chủ đã tồn tại",
+      "init_software_token_initialized": "Software token đã được khởi tạo",
+      "init_unregistered_member": "Thành viên chưa đăng ký"
+    }
+  },
+  "internalServers": {
+    "certHash": "Mã băm chứng thư số",
+    "connTypeUpdated": "Đã cập nhật loại kết nối",
+    "connectionInfo": "Loại kết nối cho các máy chủ ở vai trò nhà cung cấp dịch vụ được đặt trong tab Dịch vụ thông qua URL dịch vụ (http/https).",
+    "connectionType": "Loại kết nối",
+    "ssCertTitle": "Chứng thư số Security Server",
+    "tlsTitle": "Chứng thư số TLS của hệ thống thông tin"
+  },
+  "keys": {
+    "acmeCertOrdered": "Đã đặt mua chứng thư số thành công",
+    "addKey": "Thêm khóa",
+    "authDetailsTitle": "Chi tiết khóa AUTH",
+    "authKeyCert": "Khóa và chứng thư số AUTH",
+    "authNotSupported": "Khóa xác thực không được hỗ trợ",
+    "auth_key_with_registered_cert_warning": "Khóa có các chứng thư số cần được hủy đăng ký trước khi xóa. Bạn có muốn tiếp tục hủy đăng ký và xóa các chứng thư số liên quan cùng khóa khỏi cấu hình máy chủ không? ID khóa:",
+    "certMarkedForDeletion": "Chứng thư số đã được đánh dấu để xóa",
+    "certRegistrationInfo": "Tên DNS hoặc địa chỉ IP của Security Server",
+    "certStatus": {
+      "deletion": "Đang xóa",
+      "globalError": "Lỗi toàn cục",
+      "onlyInHWToken": "Chỉ có trong token",
+      "registered": "Đã đăng ký",
+      "registration": "Đang đăng ký",
+      "saved": "Đã lưu"
+    },
+    "certificateRegistered": "Đã gửi yêu cầu đăng ký chứng thư số thành công",
+    "certificateUnregistered": "Đã gửi yêu cầu hủy đăng ký chứng thư số thành công",
+    "csrDeleted": "Đã xóa CSR",
+    "deleteCsr": "Xóa CSR",
+    "deleteCsrText": "Bạn có chắc chắn muốn xóa CSR này không?",
+    "deleteCsrTitle": "Xóa CSR?",
+    "deleteKeyText": "Bạn có chắc chắn muốn xóa khóa này và tất cả chứng thư số liên quan khỏi cấu hình máy chủ không?",
+    "deleteTitle": "Xóa khóa?",
+    "detailsTitle": "Chi tiết khóa",
+    "expires": "Hết hạn",
+    "friendlyName": "Tên gợi nhớ",
+    "generateCsr": "Tạo CSR",
+    "globalErrors": "Lỗi toàn cục",
+    "gotIt": "Đã hiểu",
+    "helpTextApi": "API key được dùng để xác thực các lệnh gọi API tới REST API quản lý của Security Server. API key được gắn với các vai trò xác định quyền được cấp cho API key.",
+    "helpTextKeys": "Khóa và chứng thư số xác thực chứng nhận tính xác thực của một Security Server. Chúng được dùng để xác thực trong các kết nối giữa các Security Server. Khóa ký và chứng thư số ký chứng nhận tính xác thực của một Member X-Road. Chúng được dùng để ký và xác minh tính toàn vẹn của các thông điệp được trung chuyển.",
+    "helpTextSS": "Chứng thư số TLS của Security Server được dùng trong các kết nối giữa Security Server và một hệ thống thông tin. Chứng thư số TLS nội bộ được dùng làm cả chứng thư số máy khách và máy chủ tùy theo vai trò của Security Server và hệ thống thông tin.",
+    "helpTitleApi": "API key",
+    "helpTitleKeys": "Khóa AUTH và SIGN",
+    "helpTitleSS": "Chứng thư số TLS của Security Server",
+    "id": "ID",
+    "importCert": "Nhập chứng thư số",
+    "importCertOcspVerifyWarning": "Không thể kích hoạt chứng thư số vì không thể xác minh các phản hồi OCSP. Thông báo lỗi: {errorMessage}",
+    "importCertSuccess": "Tải lên chứng thư số thành công",
+    "incorrectPin": "PIN không đúng. Vui lòng thử lại.",
+    "keyAlgorithm": "Thuật toán khóa:",
+    "keyDeleted": "Đã xóa khóa",
+    "keyId": "ID khóa:",
+    "keyInfo": "Thông tin khóa",
+    "keyLabelInput": "Nhãn khóa",
+    "keySaved": "Đã lưu khóa",
+    "label": "Nhãn:",
+    "logIn": "Đăng nhập",
+    "logOut": "Đăng xuất",
+    "logOutText": "Đăng xuất khỏi token?",
+    "logOutTitle": "Đăng xuất",
+    "loggedIn": "Token đã đăng nhập",
+    "loggedOut": "Đã đăng xuất khỏi token",
+    "noIssues": "Không có vấn đề",
+    "ocsp": "OCSP",
+    "ocspStatus": {
+      "disabled": "Đã vô hiệu hóa",
+      "expired": "Đã hết hạn",
+      "good": "Tốt",
+      "revoked": "Đã thu hồi",
+      "suspended": "Đã tạm ngưng",
+      "unknown": "Không xác định"
+    },
+    "orderAcmeCertificate": "Đặt mua chứng thư số",
+    "readOnly": "Chỉ đọc:",
+    "registrationRequest": "Yêu cầu đăng ký",
+    "renewal": "Gia hạn tự động",
+    "request": "Yêu cầu",
+    "signDetailsTitle": "Chi tiết khóa SIGN",
+    "signKeyCert": "Khóa và chứng thư số SIGN",
+    "status": "Trạng thái",
+    "token": {
+      "details": "Chi tiết token",
+      "id": "ID token:",
+      "info": "Thông tin token",
+      "saved": "Đã lưu token",
+      "deleteText": "Bạn có chắc chắn muốn xóa token này và tất cả thông tin liên quan khỏi cấu hình máy chủ không?",
+      "deleteTitle": "Xóa token?",
+      "deleteSuccess": "Đã xóa token"
+    },
+    "tokenStatus": {
+      "active": "",
+      "available": "",
+      "inactive": "Không hoạt động",
+      "unavailable": "Bị khóa",
+      "unsaved": "Chưa lưu"
+    },
+    "type": "Loại:",
+    "unknown": "Chưa chỉ định loại khóa",
+    "unregisterError": "Hủy đăng ký chứng thư số thất bại. Vẫn tiếp tục xóa chứng thư số?",
+    "unregisterText": "Bạn có muốn hủy đăng ký chứng thư số này không?",
+    "unregisterTitle": "Hủy đăng ký chứng thư số"
+  },
+  "localGroup": {
+    "accessDate": "Quyền truy cập được cấp",
+    "addLocalGroup": "Thêm nhóm cục bộ",
+    "addMembers": "Thêm thành viên",
+    "addSelected": "Thêm mục đã chọn",
+    "code": "Mã",
+    "deleteText": "Bạn có chắc chắn muốn xóa nhóm này không?",
+    "deleteTitle": "Xóa nhóm?",
+    "descSaved": "Đã lưu mô tả",
+    "description": "Mô tả",
+    "groupDeleted": "Đã xóa nhóm",
+    "groupMembers": "Thành viên nhóm",
+    "id": "ID",
+    "localGroup": "Nhóm cục bộ",
+    "localGroupAdded": "Đã thêm nhóm cục bộ",
+    "memberName": "Tên thành viên",
+    "noResults": "Không tìm thấy kết quả nào.",
+    "removeAllText": "Bạn có chắc chắn muốn gỡ tất cả thành viên của nhóm này không?",
+    "removeAllTitle": "Gỡ tất cả thành viên?",
+    "removeText": "Bạn có chắc chắn muốn gỡ thành viên này không?",
+    "removeTitle": "Gỡ thành viên?",
+    "searchOptions": "Tùy chọn tìm kiếm",
+    "subsystemName": "Tên hệ thống con"
+  },
+  "localGroups": {
+    "addGroup": "Thêm nhóm",
+    "code": "Mã",
+    "description": "Mô tả",
+    "memberCount": "Số lượng thành viên",
+    "updated": "Đã cập nhật"
+  },
+  "noData": {
+    "noBackUpEncryptionKeys": "Chưa cấu hình khóa mã hóa sao lưu nào",
+    "noCertificateAuthorities": "Không có tổ chức chứng thực",
+    "noClientData": "Không có dữ liệu máy khách",
+    "noLocalGroups": "Không có nhóm cục bộ",
+    "noServiceClients": "Không có máy khách dịch vụ",
+    "noTimestampingServices": "Không có dịch vụ dấu thời gian"
+  },
+  "serviceClientType": {
+    "globalGroup": "GLOBALGROUP",
+    "localGroup": "LOCALGROUP",
+    "subsystem": "SUBSYSTEM"
+  },
+  "serviceClients": {
+    "accessRights": "Quyền truy cập",
+    "accessRightsGiven": "Quyền truy cập được cấp",
+    "addSelected": "Thêm mục đã chọn",
+    "addService": "Thêm dịch vụ",
+    "addServiceClient": "Thêm đối tượng",
+    "addServiceClientAccessRightSuccess": "Đã thêm quyền truy cập thành công",
+    "addServiceClientTitle": "Thêm một đối tượng",
+    "id": "ID",
+    "memberGroupCodeLabel": "Mã thành viên/nhóm",
+    "memberGroupStep": "Thành viên / Nhóm",
+    "name": "Tên hệ thống con / Mô tả nhóm",
+    "noAccessRights": "Không có quyền truy cập vào máy khách này",
+    "noAvailableServices": "Không có dịch vụ khả dụng",
+    "removeAll": "Gỡ tất cả",
+    "removeAllText": "Bạn có chắc chắn muốn gỡ tất cả quyền truy cập khỏi máy khách dịch vụ này không?",
+    "removeAllTitle": "Gỡ tất cả quyền truy cập?",
+    "removeOneText": "Bạn có chắc chắn muốn gỡ quyền truy cập khỏi máy khách dịch vụ này không?",
+    "removeOneTitle": "Gỡ quyền truy cập?",
+    "searchPlaceHolder": "Máy khách dịch vụ",
+    "serviceCode": "Mã dịch vụ",
+    "serviceSelectionStep": "Mã dịch vụ",
+    "servicesStep": "Dịch vụ",
+    "title": "Tiêu đề"
+  },
+  "services": {
+    "OpenApi3Description": "Mô tả OpenAPI 3",
+    "addRest": "Thêm REST",
+    "addWsdl": "Thêm WSDL",
+    "applyToAll": "Áp dụng cho tất cả trong WSDL",
+    "deleteRestText": "Bạn có chắc chắn muốn xóa dịch vụ REST này không?",
+    "deleteTitle": "Xóa mô tả dịch vụ?",
+    "deleteWsdlText": "Bạn có chắc chắn muốn xóa WSDL này không?",
+    "deleted": "Đã xóa mô tả dịch vụ",
+    "disableNotice": "Thông báo vô hiệu hóa",
+    "disableSuccess": "Đã vô hiệu hóa mô tả dịch vụ",
+    "disableTitle": "Vô hiệu hóa?",
+    "editUrl": "Sửa URL",
+    "enableSuccess": "Đã bật mô tả dịch vụ",
+    "idGroupCode": "ID / Mã nhóm",
+    "lastRefreshed": "Làm mới lần cuối: ",
+    "subsystemNameGroupDesc": "Tên hệ thống con / Mô tả nhóm",
+    "noMatches": "Không có bản ghi phù hợp",
+    "openApi3Added": "Đã thêm dịch vụ OpenApi3",
+    "openapiDetails": "Chi tiết OpenAPI 3",
+    "refreshed": "Đã làm mới",
+    "restAdded": "Đã thêm dịch vụ REST",
+    "restApiBasePath": "Đường dẫn gốc REST API",
+    "restDetails": "Chi tiết REST",
+    "service": "Dịch vụ",
+    "serviceCode": "Mã dịch vụ",
+    "serviceCodePlaceholder": "Nhập mã dịch vụ",
+    "serviceSaved": "Đã lưu dịch vụ",
+    "serviceType": "Loại URL",
+    "serviceUrl": "URL dịch vụ",
+    "service_parameters_ssl_test_warnings": {
+      "internal_server_ssl_error": "Kiểm tra chứng thư số máy chủ nội bộ thất bại. URL máy chủ upstream có đúng và Security Server có thể truy cập được không?",
+      "internal_server_ssl_handshake_error": "Bắt tay TLS với máy chủ upstream thất bại, thiếu chứng thư số máy chủ trong cấu hình:"
+    },
+    "timeout": "Thời gian chờ",
+    "timeoutSec": "Thời gian chờ (giây)",
+    "timeoutTooltip": "Thời lượng tối đa của một yêu cầu tới dịch vụ, tính bằng giây",
+    "tlsTooltip": "Xác minh chứng thư số TLS khi thiết lập kết nối an toàn",
+    "url": "URL",
+    "urlPlaceholder": "Nhập URL",
+    "urlTooltip": "URL mà các yêu cầu nhắm đến dịch vụ được chuyển hướng tới",
+    "verifyTls": "Xác minh chứng thư số TLS",
+    "warning": "Cảnh báo",
+    "warningCode": {
+      "adding_endpoints": "Thêm endpoint:",
+      "adding_services": "Thêm dịch vụ:",
+      "deleting_endpoints": "Xóa endpoint:",
+      "deleting_services": "Xóa dịch vụ:",
+      "openapi_validation_warnings": "Cảnh báo xác thực:",
+      "wsdl_validation_warnings": "Cảnh báo xác thực:"
+    },
+    "wsdlAdded": "Đã thêm WSDL",
+    "wsdlDescription": "Mô tả WSDL",
+    "wsdlDetails": "Chi tiết WSDL"
+  },
+  "ssTlsCertificate": {
+    "certificateImported": "Đã nhập chứng thư số",
+    "exportCertificate": "Xuất chứng thư số",
+    "generateCsr": "Tạo CSR",
+    "generateInternalCsr": {
+      "cancel": "HỦY",
+      "done": "HOÀN TẤT",
+      "step1": {
+        "description": "1) Trước tiên, cung cấp tên phân biệt",
+        "label": "Tên phân biệt",
+        "placeholder": "CN=mysecurityserver.example.com, O=My Organization, C=EE",
+        "tooltip": "Tên phân biệt (DN) định danh duy nhất một thực thể trong chứng thư số X.509. Các loại thuộc tính sau thường gặp trong DN: CN = Tên chung, O = Tên tổ chức, C = Mã quốc gia."
+      },
+      "step2": {
+        "description": "2) Tạo CSR mới và lưu vào nơi an toàn",
+        "generateCSR": "Tạo CSR"
+      },
+      "title": "Tạo yêu cầu ký chứng thư số TLS"
+    },
+    "generateKey": "Tạo khóa",
+    "generateTlsAndCertificateDialog": {
+      "confirmation": "Tạo khóa TLS và chứng thư số mới cho Security Server?",
+      "explanation": "Hệ thống sẽ tạo khóa TLS mới và chứng thư số tự ký cho Security Server, thay thế khóa và chứng thư số hiện có.",
+      "success": "Đã tạo khóa TLS và chứng thư số mới cho Security Server thành công",
+      "title": "Khóa TLS của Security Server"
+    },
+    "importCertificate": "Nhập chứng thư số",
+    "keyCertTitle": "Khóa và chứng thư số TLS",
+    "keyText": "Khóa TLS nội bộ"
+  },
+  "stores": {
+    "user": {
+      "currentSecurityServerNotFound": "Không thể xác định thông tin Security Server hiện tại. Phản hồi API không hợp lệ."
+    }
+  },
+  "systemParameters": {
+    "approvedCertificateAuthorities": {
+      "table": {
+        "header": {
+          "acmeIpAddresses": "IP của ACME Server",
+          "distinguishedName": "Tên phân biệt",
+          "expires": "Hết hạn",
+          "ocspCostType": "Loại chi phí OCSP",
+          "ocspResponse": "Phản hồi OCSP",
+          "ocspUrl": "URL OCSP"
+        },
+        "notAvailable": "N/A",
+        "ocspResponse": {
+          "NOT_AVAILABLE": "N/A",
+          "OCSP_RESPONSE_GOOD": "Tốt",
+          "OCSP_RESPONSE_REVOKED": "Đã thu hồi",
+          "OCSP_RESPONSE_SUSPENDED": "Đã tạm ngưng",
+          "OCSP_RESPONSE_UNKNOWN": "Không xác định"
+        }
+      },
+      "title": "Tổ chức chứng thực được phê duyệt"
+    },
+    "configurationAnchor": {
+      "action": {
+        "download": "Tải xuống",
+        "upload": {
+          "button": "Tải lên",
+          "dialog": {
+            "confirmation": "Tiếp tục nhập?",
+            "field": {
+              "generated": "Thời điểm tạo",
+              "hash": "Mã băm (SHA-224)"
+            },
+            "info": "Chi tiết neo cấu hình:",
+            "success": "Đã tải lên neo cấu hình",
+            "title": "Xác nhận chi tiết neo cấu hình"
+          }
+        }
+      },
+      "table": {
+        "header": {
+          "distinguishedName": "Mã băm (SHA-224)",
+          "generated": "Thời điểm tạo"
+        }
+      },
+      "title": "Neo cấu hình"
+    },
+    "costType": {
+      "FREE": "Miễn phí",
+      "PAID": "Có phí",
+      "UNDEFINED": "Chưa xác định"
+    },
+    "securityServer": {
+      "addressChangeInProgress": "ĐANG THAY ĐỔI",
+      "editDialog": {
+        "title": "Sửa địa chỉ Security Server"
+      },
+      "securityServer": "Security Server",
+      "serverAddress": "Địa chỉ máy chủ",
+      "updateSubmitted": "Đã gửi thay đổi địa chỉ Security Server thành công"
+    },
+    "servicePrioritizationStrategy": {
+      "timestamping": {
+        "label": "Chiến lược ưu tiên Timestamping: ",
+        "ONLY_FREE": "chỉ sử dụng các dịch vụ Timestamping miễn phí",
+        "ONLY_PAID": "chỉ sử dụng các dịch vụ Timestamping có phí",
+        "FREE_FIRST": "ưu tiên sử dụng các dịch vụ Timestamping miễn phí, nếu tất cả đều thất bại hoặc không có dịch vụ nào khả dụng thì sử dụng các dịch vụ có phí",
+        "PAID_FIRST": "ưu tiên sử dụng các dịch vụ Timestamping có phí, nếu tất cả đều thất bại hoặc không có dịch vụ nào khả dụng thì sử dụng các dịch vụ miễn phí",
+        "NONE": "sử dụng tất cả các dịch vụ Timestamping mà không ưu tiên"
+      },
+      "ocsp": {
+        "label": "Chiến lược ưu tiên OCSP: ",
+        "ONLY_FREE": "chỉ sử dụng các dịch vụ OCSP miễn phí",
+        "ONLY_PAID": "chỉ sử dụng các dịch vụ OCSP có phí",
+        "FREE_FIRST": "ưu tiên sử dụng các dịch vụ OCSP miễn phí, nếu tất cả đều thất bại hoặc không có dịch vụ nào khả dụng thì sử dụng các dịch vụ có phí",
+        "PAID_FIRST": "ưu tiên sử dụng các dịch vụ OCSP có phí, nếu tất cả đều thất bại hoặc không có dịch vụ nào khả dụng thì sử dụng các dịch vụ miễn phí",
+        "NONE": "sử dụng tất cả các dịch vụ OCSP mà không ưu tiên"
+      }
+    },
+    "timestampingServices": {
+      "action": {
+        "add": {
+          "button": "Thêm",
+          "dialog": {
+            "info": "Các dịch vụ Timestamping tin cậy:",
+            "success": "Đã thêm dịch vụ Timestamping",
+            "title": "Thêm dịch vụ Timestamping"
+          }
+        }
+      },
+      "table": {
+        "action": {
+          "delete": {
+            "button": "Xóa",
+            "confirmation": {
+              "text": "Bạn có chắc chắn muốn xóa dịch vụ Timestamping không?",
+              "title": "Bạn có chắc chắn không?"
+            },
+            "success": "Đã xóa dịch vụ Timestamping thành công"
+          }
+        },
+        "header": {
+          "serviceURL": "URL dịch vụ",
+          "timestampingService": "Dịch vụ Timestamping",
+          "costType": "Loại chi phí"
+        }
+      },
+      "title": "Dịch vụ Timestamping"
+    },
+    "title": "Tham số hệ thống"
+  },
+  "tab": {
+    "client": {
+      "details": "Chi tiết",
+      "internalServers": "Máy chủ nội bộ",
+      "localGroups": "Nhóm cục bộ",
+      "serviceClients": "Máy khách dịch vụ",
+      "services": "Dịch vụ"
+    },
+    "keys": {
+      "apiKey": "API key",
+      "signAndAuthKeys": "Khóa SIGN và AUTH",
+      "ssTlsCertificate": "Khóa TLS của Security Server"
+    },
+    "main": {
+      "clients": "Máy khách",
+      "diagnostics": "Chẩn đoán",
+      "keys": "Khóa và chứng thư số",
+      "settings": "Cài đặt"
+    },
+    "services": {
+      "endpoints": "Endpoint",
+      "parameters": "Tham số dịch vụ"
+    },
+    "settings": {
+      "backupAndRestore": "Sao lưu và khôi phục",
+      "systemParameters": "Tham số hệ thống"
+    },
+    "diagnostics": {
+      "overview": "Tổng quan",
+      "traffic": "Lưu lượng",
+      "connectionTesting": "Kiểm tra kết nối"
+    }
+  },
+  "token": {
+    "changePin": "Đổi PIN",
+    "pinChanged": "PIN của token đã được thay đổi – vui lòng đăng nhập vào token bằng PIN mới",
+    "tokenPinPolicy": "PIN của software token phải có tối thiểu 10 ký tự ASCII thuộc ít nhất ba nhóm ký tự (chữ thường, chữ hoa, chữ số, ký tự đặc biệt).",
+    "tokenPinPolicyHeader": "Chính sách PIN của token đã được bật."
+  },
+  "toolbar": {
+    "securityServerNodeType": {
+      "PRIMARY": "Nút chính",
+      "SECONDARY": "Nút phụ",
+      "undefined": ""
+    }
+  },
+  "validationError": {
+    "IdentifierChars": "ký tự định danh không hợp lệ"
+  },
+  "wizard": {
+    "addClientTitle": "Thêm máy khách",
+    "addMemberTitle": "Thêm thành viên",
+    "addSubsystemTitle": "Thêm hệ thống con",
+    "client": {
+      "addClient": "Thêm máy khách",
+      "clientExists": "Máy khách đã tồn tại",
+      "memberClassTooltip": "Mã định danh loại thành viên (ví dụ: cơ quan nhà nước, doanh nghiệp tư nhân, v.v.).",
+      "memberCodeTooltip": "Mã thành viên định danh duy nhất Member X-Road này trong loại thành viên của nó (ví dụ: mã số doanh nghiệp).",
+      "memberNameTooltip": "Tên tổ chức thành viên.",
+      "register": "Đăng ký máy khách",
+      "searchLabel": "Máy khách",
+      "subsystemCodeTooltip": "Mã hệ thống con định danh một hệ thống thông tin thuộc sở hữu của Member.",
+      "subsystemNameTooltip": "Tên của một hệ thống thông tin thuộc sở hữu của Member."
+    },
+    "clientDetails": "Chi tiết máy khách",
+    "clientInfo1": "Chỉ định chi tiết của máy khách bạn muốn thêm.",
+    "clientInfo2": "Nếu máy khách đã tồn tại, có thể chọn từ danh sách Toàn cục.",
+    "finish": {
+      "acme": {
+        "infoLine": "Đã thu thập đủ thông tin cần thiết. Khi nhấp \"Gửi\", máy khách mới sẽ được thêm vào danh sách Máy khách, đồng thời khóa và chứng thư số mới sẽ xuất hiện trong mục Khóa và chứng thư số. Chứng thư số sẽ được đặt mua từ ACME Server của CA và được nhập tự động. Sau đó có thể đăng ký máy khách mới."
+      },
+      "infoLine1": "Đã thu thập đủ thông tin cần thiết. Khi nhấp \"Gửi\", máy khách mới sẽ được thêm vào danh sách Máy khách, đồng thời khóa và CSR mới sẽ xuất hiện trong mục Khóa và chứng thư số.",
+      "infoLine2": "Để đăng ký máy khách mới, vui lòng hoàn thành các bước sau:",
+      "note": "LƯU Ý: nếu nhấp Hủy, toàn bộ dữ liệu sẽ bị mất",
+      "title": "Hoàn tất",
+      "todo1": "1) Gửi CSR đến Tổ chức chứng thực để ký",
+      "todo2": "2) Sau khi nhận lại, nhập chứng thư số kết quả vào khóa tương ứng",
+      "todo3": "3) Lúc này có thể đăng ký máy khách mới"
+    },
+    "member": {
+      "info1": "Chỉ định chi tiết của Member bạn muốn thêm.",
+      "info2": "Nếu Member đã tồn tại, có thể chọn từ danh sách Toàn cục.",
+      "memberExists": "Thành viên đã tồn tại",
+      "register": "Đăng ký thành viên",
+      "searchLabel": "Thành viên",
+      "select": "Chọn thành viên",
+      "title": "Chi tiết thành viên"
+    },
+    "memberClass": "Loại thành viên",
+    "memberCode": "Mã thành viên",
+    "memberName": "Tên thành viên",
+    "selectClient": "Chọn máy khách",
+    "selectMemberClass": "Chọn loại thành viên",
+    "signKey": {
+      "info": "Có thể đặt nhãn cho khóa SIGN mới tạo (không bắt buộc)",
+      "keyLabel": "Nhãn khóa",
+      "title": "Khóa ký"
+    },
+    "subsystem": {
+      "info1": "Chỉ định mã của hệ thống con cần thêm.",
+      "info2": "Nếu hệ thống con đã tồn tại, có thể chọn từ danh sách Toàn cục.",
+      "registerSubsystem": "Đăng ký hệ thống con",
+      "searchLabel": "Hệ thống con",
+      "selectSubsystem": "Chọn hệ thống con",
+      "subsystemAdded": "Đã thêm hệ thống con",
+      "subsystemExists": "Hệ thống con đã tồn tại"
+    },
+    "subsystemCode": "Mã hệ thống con",
+    "subsystemName": "Tên hệ thống con",
+    "token": {
+      "info": "Vui lòng chọn token nơi bạn muốn thêm khóa SIGN cho máy khách mới. Lưu ý: token phải ở trạng thái Đã đăng nhập.",
+      "loggedIn": "Đã đăng nhập",
+      "title": "Token",
+      "tokenName": "Tên token"
+    },
+    "warning": {
+      "unregistered_member": "Thành viên chưa đăng ký"
+    }
+  }
+}

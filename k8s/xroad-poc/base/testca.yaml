@@ -1,0 +1,41 @@
+# Test CA cho POC, chỉ dùng cho môi trường thử nghiệm.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: xroad-testca
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: xroad-testca }
+  template:
+    metadata:
+      labels: { app: xroad-testca }
+    spec:
+      imagePullSecrets:
+        - name: github-registry-secret
+      containers:
+        - name: testca
+          image: ghcr.io/dogootech/xrddev-testca
+          ports:
+            - name: http
+              containerPort: 8888
+          resources:
+            requests: { memory: 32Mi }
+            limits: { memory: 512Mi }
+          volumeMounts:
+            - name: certs
+              mountPath: /home/ca/certs
+      volumes:
+        - name: certs
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: xroad-testca
+spec:
+  selector: { app: xroad-testca }
+  ports:
+    - name: http
+      port: 8888
+      targetPort: http

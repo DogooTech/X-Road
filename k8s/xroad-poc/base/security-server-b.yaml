@@ -1,0 +1,63 @@
+# Security Server của tổ chức B (PostgreSQL tích hợp sẵn trong container).
+# Cổng theo Dockerfile: 4000 admin, 8080/8443 proxy, 5500 SS-to-SS, 5577 UI API.
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: xroad-ss-b
+spec:
+  serviceName: xroad-ss-b
+  replicas: 1
+  selector:
+    matchLabels: { app: xroad-ss-b }
+  template:
+    metadata:
+      labels: { app: xroad-ss-b }
+    spec:
+      imagePullSecrets:
+        - name: github-registry-secret
+      containers:
+        - name: security-server
+          image: ghcr.io/dogootech/xrddev-security-server
+          # Tắt listener cổng 80 (ACME): user xroad không bind được cổng < 1024
+          command: ["/bin/bash", "-c", "sed -i 's/acme-challenge-port-enabled=true/acme-challenge-port-enabled=false/' /etc/xroad/conf.d/override-docker.ini && exec /root/entrypoint.sh"]
+          ports:
+            - name: admin
+              containerPort: 4000
+            - name: proxy-http
+              containerPort: 8080
+            - name: proxy-https
+              containerPort: 8443
+            - name: ss-to-ss
+              containerPort: 5500
+            - name: ui-api
+              containerPort: 5577
+          resources:
+            requests: { memory: 512Mi }
+            limits: { memory: 2560Mi }
+          readinessProbe:
+            tcpSocket: { port: admin }
+            initialDelaySeconds: 60
+            periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: xroad-ss-b
+spec:
+  selector: { app: xroad-ss-b }
+  ports:
+    - name: admin
+      port: 4000
+      targetPort: admin
+    - name: proxy-http
+      port: 8080
+      targetPort: proxy-http
+    - name: proxy-https
+      port: 8443
+      targetPort: proxy-https
+    - name: ss-to-ss
+      port: 5500
+      targetPort: ss-to-ss
+    - name: ui-api
+      port: 5577
+      targetPort: ui-api

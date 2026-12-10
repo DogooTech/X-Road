@@ -1,0 +1,45 @@
+# Central Server X-Road (PostgreSQL tích hợp sẵn trong container).
+# Secret xroad-token-pin được tạo bởi create-secrets.sh.
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: xroad-central-server
+spec:
+  serviceName: xroad-central-server
+  replicas: 1
+  selector:
+    matchLabels: { app: xroad-central-server }
+  template:
+    metadata:
+      labels: { app: xroad-central-server }
+    spec:
+      imagePullSecrets:
+        - name: github-registry-secret
+      containers:
+        - name: central-server
+          image: ghcr.io/dogootech/xrddev-central-server
+          ports:
+            - name: admin
+              containerPort: 4000
+          env:
+            - name: XROAD_TOKEN_PIN
+              valueFrom:
+                secretKeyRef: { name: xroad-token-pin, key: pin }
+          resources:
+            requests: { memory: 512Mi }
+            limits: { memory: 2560Mi }
+          readinessProbe:
+            tcpSocket: { port: admin }
+            initialDelaySeconds: 60
+            periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: xroad-central-server
+spec:
+  selector: { app: xroad-central-server }
+  ports:
+    - name: admin
+      port: 4000
+      targetPort: admin

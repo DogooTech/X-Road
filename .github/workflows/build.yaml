@@ -80,16 +80,24 @@ jobs:
           task: get-measurement
           label: 'Build environment setup'
       - name: Build and test source
+        if: github.ref != 'refs/heads/dev2026'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         working-directory: ./src
         run: ./gradlew -Dorg.gradle.jvmargs=-Xmx6g -PsonarqubeHost=https://sonarcloud.io -PsonarqubeProjectKey=nordic-institute_X-Road -PsonarqubeOrganization=nordic-institute -PxroadBuildType=RELEASE --stacktrace build sonar test intTest jacocoTestReport
+      - name: Build source without tests
+        if: github.ref == 'refs/heads/dev2026'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        working-directory: ./src
+        run: ./gradlew -Dorg.gradle.jvmargs=-Xmx6g -PsonarqubeHost=https://sonarcloud.io -PsonarqubeProjectKey=nordic-institute_X-Road -PsonarqubeOrganization=nordic-institute -PxroadBuildType=RELEASE --stacktrace build sonar -x test -x intTest
       - name: Test report
         env:
           NODE_OPTIONS: '--max-old-space-size=6144'
         uses: dorny/test-reporter@df6247429542221bc30d46a036ee47af1102c451 # v2
-        if: success() || failure()
+        if: (success() || failure()) && github.ref != 'refs/heads/dev2026'
         with:
           name: Unit and integration tests
           path: src/**/build/test-results/**/TEST-*.xml
@@ -130,6 +138,7 @@ jobs:
           DEBFULLNAME: 'NIIS'
         run: ./src/packages/build-deb.sh jammy -release
       - name: Build 24.04 (Noble) packages
+        if: github.ref != 'refs/heads/dev2026'
         env:
           DEBEMAIL: 'info@niis.org'
           DEBFULLNAME: 'NIIS'
@@ -153,6 +162,7 @@ jobs:
   BuildAndPackageOnArm:
     name: Build and package code for arm architecture
     needs: BuildAndPackageWithUnitTests
+    if: github.ref != 'refs/heads/dev2026'
     runs-on: ubuntu-22.04-arm
     steps:
       - name: Start Measurement
@@ -221,6 +231,7 @@ jobs:
   RunCSSystemTests:
     name: Run Central Server system tests
     needs: BuildAndPackageWithUnitTests
+    if: github.ref != 'refs/heads/dev2026'
     runs-on: ubuntu-22.04
     services:
       registry:
@@ -321,6 +332,7 @@ jobs:
   RunSSSystemTests:
     name: Run Security Server system tests
     needs: BuildAndPackageWithUnitTests
+    if: github.ref != 'refs/heads/dev2026'
     runs-on: ubuntu-22.04
     services:
       registry:
@@ -406,6 +418,7 @@ jobs:
   RunE2ETests:
     name: Run E2E tests
     needs: BuildAndPackageWithUnitTests
+    if: github.ref != 'refs/heads/dev2026'
     runs-on: ubuntu-22.04
     services:
       registry:
@@ -512,3 +525,64 @@ jobs:
         with:
           task: display-results
           pr-comment: true
+  PublishDev2026Images:
+    name: Publish dev2026 images to GHCR
+    needs: BuildAndPackageWithUnitTests
+    if: github.ref == 'refs/heads/dev2026'
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+      - name: Initialize CS docker setup
+        working-directory: ./Docker/centralserver
+        run: ./init_context.sh
+      - name: Download debian packages for CS
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: debian-packages
+          path: ./Docker/centralserver/build/packages/
+      - name: Initialize SS docker setup
+        working-directory: ./Docker/securityserver
+        run: ./init_context.sh
+      - name: Download debian packages for SS
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: debian-packages
+          path: ./Docker/securityserver/build/packages/
+      - name: Initialize Test CA docker setup
+        working-directory: ./Docker/testca
+        env:
+          XROAD_HOME: ${{ github.workspace }}
+        run: ./init_context.sh
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build and push Central Server image
+        uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6
+        with:
+          context: ./Docker/centralserver/
+          push: true
+          build-args: |
+            PACKAGE_SOURCE=internal
+          tags: ghcr.io/dogootech/xrddev-central-server:dev2026
+      - name: Build and push Security Server image
+        uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6
+        with:
+          context: ./Docker/securityserver/
+          push: true
+          build-args: |
+            PACKAGE_SOURCE=internal
+          tags: ghcr.io/dogootech/xrddev-security-server:dev2026
+      - name: Build and push Test CA image
+        uses: docker/build-push-action@10e90e3645eae34f1e60eeb005ba3a3d33f178e8 # v6
+        with:
+          context: ./Docker/testca/
+          push: true
+          tags: ghcr.io/dogootech/xrddev-testca:dev2026

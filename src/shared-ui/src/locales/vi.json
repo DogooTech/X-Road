@@ -1,0 +1,290 @@
+{
+  "403": {
+    "goBack": "Quay lại",
+    "mainTitle": "Từ chối truy cập",
+    "text": "Có vẻ bạn không có quyền xem trang này. Nếu cho rằng đây là nhầm lẫn, hãy kiểm tra xem đã đăng nhập đúng tài khoản chưa hoặc liên hệ quản trị viên để hỏi về quyền truy cập của bạn.",
+    "topTitle": "Bị cấm"
+  },
+  "404": {
+    "pageNotFound": "404 - không tìm thấy trang",
+    "text": "Có vẻ bạn đã tìm thấy",
+    "textUnicorn": "kỳ lân"
+  },
+  "action": {
+    "activate": "Kích hoạt",
+    "add": "Thêm",
+    "addClient": "Thêm máy khách",
+    "addMember": "Thêm thành viên",
+    "addSubsystem": "Thêm hệ thống con",
+    "cancel": "Hủy",
+    "close": "Đóng",
+    "confirm": "Xác nhận",
+    "continue": "Tiếp tục",
+    "copy": "Sao chép",
+    "copyId": "Sao chép ID",
+    "deactivate": "Vô hiệu hóa",
+    "delete": "Xóa",
+    "done": "Hoàn tất",
+    "download": "Tải xuống",
+    "edit": "Sửa",
+    "emptySearch": "Không tìm thấy kết quả nào cho tìm kiếm {msg}.",
+    "export": "Xuất",
+    "finish": "Hoàn thành",
+    "goToFront": "Đến trang chủ",
+    "next": "Tiếp theo",
+    "no": "Không",
+    "noData": "Không có dữ liệu",
+    "ok": "Ok",
+    "previous": "Trước",
+    "refresh": "Làm mới",
+    "register": "Đăng ký",
+    "remove": "Gỡ bỏ",
+    "removeAll": "Gỡ bỏ tất cả",
+    "restore": "Khôi phục",
+    "save": "Lưu",
+    "search": "Tìm kiếm",
+    "searching": "Đang tìm kiếm...",
+    "submit": "Gửi",
+    "unregister": "Hủy đăng ký",
+    "upload": "Tải lên",
+    "yes": "Có"
+  },
+  "alert": {
+    "count": "Số lỗi trùng lặp:",
+    "id": "ID"
+  },
+  "apiKey": {
+    "createApiKey": {
+      "button": "TẠO API KEY",
+      "step": {
+        "keyDetails": {
+          "apiKey": "API key",
+          "apiKeyID": "ID của API key",
+          "assignedRoles": "Vai trò được gán",
+          "createKeyButton": "Tạo khóa",
+          "name": "Chi tiết khóa",
+          "note": "LƯU Ý: hãy lưu API key ở nơi an toàn. API key chỉ hiển thị tại thời điểm tạo khóa. Khóa sẽ không được hiển thị lại và không thể truy xuất sau này."
+        },
+        "roles": {
+          "description": "Vui lòng chọn các vai trò gắn với API key. Các vai trò xác định quyền được cấp cho API key.",
+          "name": "Vai trò",
+          "selectRoles": "Chọn vai trò"
+        }
+      },
+      "success": "Tạo API key thành công",
+      "title": "Tạo API key"
+    },
+    "edit": {
+      "roleRemoveOnly": "(chỉ gỡ bỏ)"
+    },
+    "role": {
+      "XROAD_REGISTRATION_OFFICER": "Cán bộ đăng ký",
+      "XROAD_SECURITY_OFFICER": "Cán bộ bảo mật",
+      "XROAD_SYSTEM_ADMINISTRATOR": "Quản trị viên hệ thống"
+    },
+    "table": {
+      "action": {
+        "edit": {
+          "button": "Sửa",
+          "dialog": {
+            "message": "Các vai trò gắn với API key:",
+            "title": "Sửa API key (ID: {id})"
+          },
+          "success": "Đã lưu API key có ID {id}"
+        },
+        "revoke": {
+          "button": "Thu hồi khóa",
+          "confirmationDialog": {
+            "message": "Bạn có chắc chắn muốn thu hồi API key có ID {id} không?",
+            "title": "Bạn có chắc chắn không?"
+          },
+          "success": "Đã thu hồi thành công API key có ID {id}"
+        }
+      },
+      "header": {
+        "id": "ID",
+        "roles": "Vai trò"
+      }
+    }
+  },
+  "backup": {
+    "createBackup": {
+      "button": "Sao lưu cấu hình",
+      "messages": {
+        "localConfWarning": "Cảnh báo! Tệp “/etc/xroad/services/local.conf” dùng để ghi đè cấu hình đã lỗi thời và không còn được đưa vào bản sao lưu. Nên sử dụng tệp “/etc/xroad/services/local.properties” thay thế.",
+        "success": "Đã tạo thành công bản sao lưu {file}"
+      }
+    },
+    "deleteBackup": {
+      "dialog": {
+        "confirmation": "Bạn có chắc chắn muốn xóa bản sao lưu {file} không?",
+        "title": "Bạn có chắc chắn không?"
+      },
+      "success": "Đã xóa bản sao lưu {file}"
+    },
+    "restoreFromBackup": {
+      "dialog": {
+        "confirmation": "Bạn có chắc chắn muốn khôi phục từ {file} không?",
+        "title": "Bạn có chắc chắn không?"
+      },
+      "success": "Đã khôi phục cấu hình từ {file}"
+    },
+    "uploadBackup": {
+      "button": "Tải lên bản sao lưu",
+      "confirmationDialog": {
+        "confirmation": "Tệp {name} đã tồn tại, bạn có chắc chắn muốn ghi đè không?",
+        "title": "Tệp đã tồn tại"
+      },
+      "success": "Đã tải lên thành công bản sao lưu {file}"
+    }
+  },
+  "cert": {
+    "certificate": "Chứng thư số",
+    "ecParameters": "Tham số khóa công khai EC",
+    "ecPoint": "Điểm khóa công khai EC",
+    "hashInfo": "Hash (SHA-256)",
+    "keyUsage": {
+      "CRL_SIGN": "Ký CRL",
+      "DATA_ENCIPHERMENT": "Mã hóa dữ liệu",
+      "DECIPHER_ONLY": "Chỉ giải mã",
+      "DIGITAL_SIGNATURE": "Chữ ký số",
+      "ENCIPHER_ONLY": "Chỉ mã hóa",
+      "KEY_AGREEMENT": "Thỏa thuận khóa",
+      "KEY_CERT_SIGN": "Ký chứng thư số",
+      "KEY_ENCIPHERMENT": "Mã hóa khóa",
+      "NON_REPUDIATION": "Chống chối bỏ"
+    },
+    "rsaExp": "Số mũ khóa công khai RSA",
+    "rsaModulus": "Modulus khóa công khai RSA"
+  },
+  "error_code": {
+    "api_key_not_found": "Không tìm thấy API key",
+    "backup_file_not_found": "Không tìm thấy bản sao lưu",
+    "backup_generation_failed": "Tạo bản sao lưu thất bại",
+    "backup_restore_interrupted": "Quá trình khôi phục bản sao lưu đã bị gián đoạn",
+    "core": {
+      "op_monitor": {
+        "network_error": "Lỗi mạng: Operational Monitoring không khả dụng"
+      },
+      "signer": {
+        "cert_not_found": "Không tìm thấy chứng thư số",
+        "key_not_found": "Không tìm thấy khóa",
+        "network_error": "Hiện không thể kết nối tới Signer.",
+        "pin_incorrect": "PIN không hợp lệ",
+        "token_not_available": "Token không khả dụng",
+        "token_not_found": "Không tìm thấy token",
+        "unknown_member": "X-Road core - signer: Thành viên không xác định"
+      }
+    },
+    "generate_backup_interrupted": "Quá trình tạo bản sao lưu đã bị gián đoạn",
+    "internal_error": "Lỗi nội bộ. Xem nhật ký máy chủ để biết thêm chi tiết",
+    "invalid_backup_file": "Tệp sao lưu không hợp lệ",
+    "invalid_certificate": "Chứng thư số X.509 không hợp lệ",
+    "invalid_distinguished_name": "Distinguished name không hợp lệ",
+    "invalid_filename": "Tên tệp không hợp lệ",
+    "resource_read_failed": "Đọc tài nguyên thất bại",
+    "restore_process_failed": "Quá trình khôi phục thất bại",
+    "token_fetch_failed": "Lỗi khi lấy danh sách token.",
+    "token_not_found": "Không tìm thấy token.",
+    "token_weak_pin": "Mã PIN được cung cấp quá yếu",
+    "tr": {
+      "check_signer_logs": "Vui lòng kiểm tra nhật ký signer để biết chi tiết.",
+      "code": "Mã: {0}",
+      "pin_min_char_classes_count": "Số nhóm ký tự tối thiểu của PIN: {0}",
+      "pin_min_length": "Độ dài tối thiểu của PIN: {0}"
+    },
+    "validation_failure": "Xác thực thất bại"
+  },
+  "fields": {
+    "code": "Mã",
+    "description": "Mô tả",
+    "memberClass": "Loại thành viên",
+    "password": "Mật khẩu",
+    "securityServerCode": "Mã Security Server",
+    "shared": "sharedlib",
+    "subsystemName": "Tên hệ thống con",
+    "username": "LIB-Username"
+  },
+  "footer": {
+    "copyright": {
+      "company": "Nordic Institute for Interoperability Solutions (NIIS)",
+      "licenceInfo": "Thông tin giấy phép",
+      "title": "Bản quyền"
+    },
+    "software": {
+      "feedback": "Phản hồi",
+      "title": "Phần mềm",
+      "versionPrefix": "X-Road"
+    }
+  },
+  "global": {
+    "all": "Tất cả",
+    "name": "Tên"
+  },
+  "keys": {
+    "gotIt": "Đã hiểu",
+    "token": {
+      "label": "Token:"
+    }
+  },
+  "locals_demo": "Nội dung này được bản địa hóa trong thư viện",
+  "login": {
+    "errorMsg401": "Sai tên đăng nhập hoặc mật khẩu",
+    "generalError": "Đăng nhập thất bại. Vui lòng thử lại.",
+    "logIn": "Đăng nhập",
+    "logOut": "Đăng xuất"
+  },
+  "logout": {
+    "idleWarning": "Bạn đã không hoạt động trong 30 phút và phiên làm việc đã hết hạn. Vì lý do bảo mật, bạn sẽ bị đăng xuất.",
+    "sessionExpired": "Phiên làm việc đã hết hạn"
+  },
+  "noData": {
+    "loading": "Đang tải... Vui lòng đợi",
+    "noBackups": "Chưa có bản sao lưu",
+    "noCertificate": "Không có chứng thư số",
+    "noCertificates": "Không có chứng thư số",
+    "noData": "Không có dữ liệu",
+    "noMatches": "Không có mục nào khớp với tiêu chí",
+    "noServices": "Không có dịch vụ",
+    "noTokens": "Không có token"
+  },
+  "type": "Loại",
+  "validation": {
+    "messages": {
+      "address": "Trường {field} chứa ký tự không hợp lệ"
+    }
+  },
+  "validationError": {
+    "AssertFalse": "giá trị phải là 'false'",
+    "AssertTrue": "giá trị phải là 'true'",
+    "DecimalMax": "giá trị số vượt quá mức tối đa cho phép",
+    "DecimalMin": "giá trị số thấp hơn mức tối thiểu cho phép",
+    "Digits": "giá trị chỉ được chứa chữ số",
+    "Email": "giá trị không đúng định dạng email",
+    "Future": "giá trị ngày giờ phải ở tương lai",
+    "FutureOrPresent": "giá trị ngày giờ phải là hiện tại hoặc tương lai",
+    "Max": "giá trị số vượt quá mức tối đa cho phép",
+    "Min": "giá trị số thấp hơn mức tối thiểu cho phép",
+    "Negative": "giá trị số phải nhỏ hơn không",
+    "NegativeOrZero": "giá trị số phải nhỏ hơn hoặc bằng không",
+    "NoBackslashes": "giá trị không được chứa ký tự gạch chéo ngược (\\)",
+    "NoColons": "giá trị không được chứa ký tự dấu hai chấm (:)",
+    "NoForwardslashes": "giá trị không được chứa ký tự gạch chéo (/)",
+    "NoPercents": "giá trị không được chứa ký tự phần trăm (%)",
+    "NoSemicolons": "giá trị không được chứa ký tự dấu chấm phẩy (;)",
+    "Normalized": "giá trị phải được chuẩn hóa",
+    "NotBlank": "giá trị không được để trống",
+    "NotEmpty": "giá trị không được rỗng",
+    "NotNull": "giá trị là bắt buộc",
+    "Null": "giá trị không được thiết lập",
+    "Past": "giá trị ngày giờ phải ở quá khứ",
+    "PastOrPresent": "giá trị ngày giờ phải là hiện tại hoặc quá khứ",
+    "Pattern": "giá trị không khớp với định dạng yêu cầu",
+    "Positive": "giá trị số phải lớn hơn không",
+    "PositiveOrZero": "giá trị số phải lớn hơn hoặc bằng không",
+    "Size": "giá trị không đáp ứng yêu cầu về độ dài",
+    "ValidHostAddress": "Cần tên miền đầy đủ hợp lệ (ví dụ: host.example.org) hoặc địa chỉ IP công khai (ví dụ: 192.168.123.123)",
+    "ValidHostAddressField": "Cần địa chỉ IP hoặc tên miền đầy đủ hợp lệ"
+  },
+  "warning": "Cảnh báo"
+}
